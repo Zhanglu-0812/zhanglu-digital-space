@@ -438,5 +438,45 @@
     "width": 2021,
     "height": 778,
     "alt": "内测、公测与一两个月后的问号"
+  },
+  "/images/posts/history-companions/cover.webp": {
+    "width": 1600,
+    "height": 682,
+    "alt": "封面 · 当下的我走在前面，许多历史人物在身后同行"
+  },
+  "/images/posts/history-companions/history-class.webp": {
+    "width": 1600,
+    "height": 900,
+    "alt": "开篇 · 历史课上，课本还摊着"
+  },
+  "/images/posts/history-companions/before-testing.webp": {
+    "width": 1600,
+    "height": 900,
+    "alt": "反复纠结 · 小程序内测之前"
+  },
+  "/images/posts/history-companions/notes-in-november.webp": {
+    "width": 1600,
+    "height": 900,
+    "alt": "11 月 15 日写下「我选择做一个产品，是对的选择吗？」，11 月 25 日记下「回到根本，其实还是在做比较。」"
+  },
+  "/images/posts/history-companions/xuanzang-turning-west.webp": {
+    "width": 1600,
+    "height": 900,
+    "alt": "玄奘折返途中拨转马头 · 场景插画"
+  },
+  "/images/posts/history-companions/xu-xiake-and-the-river.webp": {
+    "width": 1600,
+    "height": 900,
+    "alt": "徐霞客用实地所见核对隆安县城与右江的位置 · 场景插画"
+  },
+  "/images/posts/history-companions/find-a-companion.webp": {
+    "width": 1448,
+    "height": 1086,
+    "alt": "三步方法卡：把两三周的笔记交给 AI，从难题、关注、喜欢、感受中挑一件，找经历过类似事情的人，核对他的选择、结果和出处。"
+  },
+  "/images/posts/history-companions/keep-walking.webp": {
+    "width": 1600,
+    "height": 900,
+    "alt": "张路拿着笔记本回头打招呼"
   }
 }
